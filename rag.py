@@ -34,7 +34,7 @@ def build_records(pages, source, chunk_size=200, overlap=40):
     return records
 
 
-PDF_PATH = "M1.pdf"
+PDF_PATH = "YOUR_FILE _PATH"
 pages = load_pdf(PDF_PATH)
 records = build_records(pages, source=PDF_PATH)
 texts = [r["text"] for r in records]
